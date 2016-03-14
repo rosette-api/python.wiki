@@ -1,3 +1,3 @@
 ## Python binding for the Rosette API
 
-Summary information coming soon!
+Welcome! This is the repo for the Python client binding for the [Rosette API](https://developer.rosette.com/). Our goal is to make it as easy as possible for a Python developer to take advantage of the text analytics capabilities of the Rosette API.
