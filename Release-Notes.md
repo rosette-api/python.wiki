@@ -10,6 +10,7 @@ These changes should not require modifications to your bindings calls, but repre
 
 
 ### 0.10.0 ###
-* 
+* The `unit`, `contentType`, and `contentBytes` input parameters have been removed. Base64-encoded input should be sent as an input file.
+* The `X-RosetteAPI-RequestId` and `X-RosetteAPI-ProcessedLanguage` values have been added as response headers, which can be accessed by the function
 
 
