@@ -2,7 +2,8 @@
 These are modifications since the previous release that require changes in your calls to the binding.
 
 ### 1.0.0 ###
-* Functions `translate_name()` and `matched_name()` have been deprecated and replaced with `name_translation()` and `name_similarity()` to represent the respective RosetteAPI endpoint name changes. 
+* Functions `translate_name()` and `matched_name()` have been deprecated and replaced with `name_translation()` and `name_similarity()` to represent the respective RosetteAPI endpoint name changes.
+* All responses now include the response headers in the returned dict -- make sure to access or filter the desired JSON response object in your code. Related to Rosette API's new headers mentioned [here](https://developer.rosette.com/features-and-functions#release-notes). 
 
 
 ## Internal Changes ##
