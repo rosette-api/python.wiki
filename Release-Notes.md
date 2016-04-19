@@ -1,5 +1,8 @@
 ## Critical Changes ##
-These are modifications since the previous release that require changes in your calls to the binding.
+These are modifications since the previous release that require changes in your calls to the binding. 
+
+### 1.0.1 (Develop) ###
+* (optional) genre parameter added
 
 ### 1.0.0 ###
 * Functions `translate_name()` and `matched_name()` have been deprecated and replaced with `name_translation()` and `name_similarity()` to represent the respective RosetteAPI endpoint name changes.
@@ -9,6 +12,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
+### 1.0.1 (Develop) ###
+* Internal restructuring to remove obsolete code and encapsulate request operations
+* Revised unit tests to be individual per endpoint and exception
 
 ### 1.0.0 ###
 * The `unit`, `contentType`, and `contentBytes` input parameters have been removed. Base64-encoded input should be sent as an input file.
