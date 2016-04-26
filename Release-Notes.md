@@ -1,7 +1,9 @@
 ## Critical Changes ##
-These are modifications since the previous release that require changes in your calls to the binding. 
+These are modifications since the previous release that require changes in your calls to the binding.
+ 
+### 1.1.1 (Develop) ###
 
-### 1.0.1 (Develop) ###
+### 1.1.0 ###
 * (optional) genre parameter added
 
 ### 1.0.0 ###
@@ -12,7 +14,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 
-### 1.0.1 (Develop) ###
+### 1.1.1 (Develop) ###
+
+### 1.1.0 ###
 * Internal restructuring to remove obsolete code and encapsulate request operations
 * Revised unit tests to be individual per endpoint and exception
 
