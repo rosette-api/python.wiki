@@ -3,7 +3,7 @@ These are modifications since the previous release that require changes in your 
 ### 1.1.2 (Develop) ###
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
 * resolve_entities parameter is not available anymore (entities method returns QIDs by default)
-* linkEntities option is available to turn off QIDs through `api.setOption("linkEntities", false)` 
+* linkEntities option is available to turn off QIDs through `api.setOption("linkEntities", False)` 
 
 ### 1.1.1 ###
 * Added `api.setOption`, `api.getOption` and `api.clearOptions` to allow users to manage options as needed
