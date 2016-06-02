@@ -1,6 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.1.2 (Develop) ###
+* Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
+* resolve_entities parameter is not available anymore (entities method returns QIDs by default)
+* linkEntities option is available to turn off QIDs through `api.setOption("linkEntities", false)` 
 
 ### 1.1.1 ###
 * Added `api.setOption`, `api.getOption` and `api.clearOptions` to allow users to manage options as needed
@@ -17,8 +20,6 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.1.2 (Develop) ###
-* Binding reflects unification of entities and entities/linked endpoints; entities returns a new response model which includes QIDs by default
-* linkEntities option is available to turn off QIDs 
 
 ### 1.1.1 ###
 * Updated unit tests to test the option methods
