@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.2.1 (Develop) ###
+* Api.text_embedding added
+
 ### 1.2.0 ###
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
 * resolve_entities parameter is not available anymore (entities method returns QIDs by default)
@@ -21,6 +23,7 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.2.1 (Develop) ###
+* max connections set according to Concurrency returned from Rosette API
 
 ### 1.2.0 ###
 * -
