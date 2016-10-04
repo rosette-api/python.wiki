@@ -24,6 +24,7 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.3.1 (Develop) ###
+* removed 429 loop.  All non-200 codes will be reported as exceptions
 ### 1.3.0 ###
 * max connections set according to Concurrency returned from Rosette API
 
