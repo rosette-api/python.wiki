@@ -1,6 +1,11 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.4.1 (Develop) ###
+### 1.4.2 (Develop) ###
+### 1.4.1 ###
+* Api.setUrlParameter(name, value) added, NOTE: "name" can be removed by setting value = None
+* Api.getUrlParameter(name) added
+* Api.clearUrlParameters() added
+
 ### 1.4.0 ###
 * Api.syntax_dependencies added
 
@@ -26,7 +31,7 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.4.1 (Develop) ###
+### 1.4.2 (Develop) ###
 ### 1.4.0 ###
 * removed 429 loop.  All non-200 codes will be reported as exceptions
 ### 1.3.0 ###
