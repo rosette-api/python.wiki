@@ -1,7 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.4.3 (Develop) ###
-### 1.4.2 ###
+### 1.5.1 (Develop) ###
+
+### 1.5.0 ###
 * Bug fix for file + setUrlParameter
 
 ### 1.4.1 ###
@@ -34,8 +35,9 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.4.3 (Develop) ###
-### 1.4.2 ###
+### 1.5.1 (Develop) ###
+
+### 1.5.0 ###
 * added setUrlParameter logic to multipart handling
 
 ### 1.4.0 ###
