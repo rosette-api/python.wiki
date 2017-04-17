@@ -1,6 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.5.1 (Develop) ###
+* New Endpoints, transliteration and name_deduplication
+* MorphologyOptions class, used for setting the morphology option in the call to morphology has been refactored as api.morphology_options['<output type>'], where output type is 'COMPOUND_COMPONENTS', 'HAN_READINGS', 'LEMMAS', 'PARTS_OF_SPEECH', 'COMPLETE'
+* Examples added for transliteration and name_deduplication
 
 ### 1.5.0 ###
 * Bug fix for file + setUrlParameter
@@ -36,6 +39,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.5.1 (Develop) ###
+* Code cleanup per pep8
+* unit tests added for the new endpoints, transliteration and name_deduplication
 
 ### 1.5.0 ###
 * added setUrlParameter logic to multipart handling
