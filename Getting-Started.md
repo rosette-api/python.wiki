@@ -14,7 +14,7 @@ The Python binding requires Python 2.6 or greater and is available through pip:
 # -*- coding: utf-8 -*-
 
 # 2. Imports from rosette.api.
-from rosette.api import API, DocumentParameters, MorphologyOutput
+from rosette.api import API, DocumentParameters, RosetteException
 
 # 3. Create API object.
 api = API("[your_api-key]")
