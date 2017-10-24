@@ -1,6 +1,8 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
-### 1.7.1 (Develop) ###
+### 1.8.1 (Develop) ###
+
+### 1.8.0 ###
 * New Topics endpoint
 * New Topics example
 
@@ -44,7 +46,9 @@ These are modifications since the previous release that may require changes in y
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.7.1 (Develop) ###
+### 1.8.1 (Develop) ###
+
+### 1.8.0 ###
 * topics endpoint
 * example code cleanup
 
