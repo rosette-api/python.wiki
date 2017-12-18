@@ -1,6 +1,7 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
 ### 1.8.3 (Develop) ###
+* No longer tested on 2.6 or 3.3
 
 ### 1.8.2 ###
 * Fixed an open file handle
