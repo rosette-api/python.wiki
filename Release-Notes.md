@@ -1,6 +1,8 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
-### 1.8.3 (Develop) ###
+### 1.9.0 ###
+* Multilingual language identification example
+* User Agent includes runtime version
 * No longer tested on 2.6 or 3.3
 
 ### 1.8.2 ###
