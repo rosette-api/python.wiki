@@ -5,7 +5,7 @@ These are modifications since the previous release that may require changes in y
 * New Similar Terms example
 * `/text-embedding` endpoint changed to `/semantics/vector`
 * `/text-embedding` example changed to `/semantics/vector` example
-* New example URL in Categories example
+* New URL in Categories example
 * Comments added to examples demonstrating how to set options
 
 ### 1.9.0 ###
