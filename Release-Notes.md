@@ -3,6 +3,7 @@ These are modifications since the previous release that may require changes in y
 ### 1.12.1 ###
 * New Similar Terms endpoint `/semantics/similar` 
 * New Similar Terms example
+* `text-embedding` endpoint changed to `/semantics/vector`
 * New example URL in Categories example
 * Comments added to examples demonstrating how to set options
 
