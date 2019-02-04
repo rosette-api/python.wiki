@@ -1,5 +1,11 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.12.1 ###
+* New Similar Terms endpoint `/semantics/similar` 
+* New Similar Terms example
+* New example URL in Categories example
+* Comments added to examples demonstrating how to set options
+
 ### 1.9.0 ###
 * Multilingual language identification example
 * User Agent includes runtime version
