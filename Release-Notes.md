@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.20.0 - 12 January 2022
+* Add `set_pool_size()` method.
+
 ### 1.14.4
 * Support unfielded addresses and update address example for /address-similarity
 
