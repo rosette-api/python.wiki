@@ -1,8 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
-### 1.20.0 - 12 January 2022
-* Add `set_pool_size()` method.
+### 1.24.0 (13 January 2022)
+* Removed `genre` field
+* Removed `from __future__ import print_function`
+
+### 1.20.0 (12 January 2022)
+* Add `set_pool_size()` method
 
 ### 1.14.4
 * Support unfielded addresses and update address example for /address-similarity
