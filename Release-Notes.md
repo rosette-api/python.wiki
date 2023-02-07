@@ -1,8 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
-### 1.24.0 (13 January 2023)
+### TBD
 * Removed `genre` field
+
+### 1.24.0 (2 February 2023)
+* Adding warning log if the `genre` field is present
 * Removed `from __future__ import print_function`
 
 ### 1.20.0 (12 January 2022)
