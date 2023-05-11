@@ -1,8 +1,12 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
-### TBD
+### 1.25.1 (11 May 2023)
 * Removed `genre` field
+* Fixed crash when trying to set debug header.
+* Allow parameter overrides for `/name-similarity` and `/address-similarity`.  See the `examples` directory for an example.
+* Sonar updates.
+* Jenkins updates.
 
 ### 1.24.0 (2 February 2023)
 * Adding warning log if the `genre` field is present
