@@ -1,6 +1,13 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.28.0 (11 January 2024)
+* Adding support for the `/events` endpoint (RCB-601)
+* Adding support for negation for `/events` (TEJ-2055)
+* Refactor parameter handling for Names endpoints. (RCB-622)
+* Dropping support for Python 3.7
+* Adding support for Python 3.12.
+
 ### 1.25.1 (11 May 2023)
 * Removed `genre` field
 * Fixed crash when trying to set debug header.
