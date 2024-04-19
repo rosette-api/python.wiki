@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.29.0 (19 April 2024)
+* Adding support and example for `/record-similarity`
+* Adding line to `entities` example to show how to use Indoc Coref Server.
+* Branding, websites, email addresses, logos.
+
 ### 1.28.0 (11 January 2024)
 * Adding support for the `/events` endpoint (RCB-601)
 * Adding support for negation for `/events` (TEJ-2055)
