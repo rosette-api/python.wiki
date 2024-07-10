@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.30.0 (10 July 2024)
+* Solved compatibility issue with requests >= 2.32.0
+* record_similarity allows calls with `RecordSimilarityParameters` without fields and properties 
+
 ### 1.29.0 (19 April 2024)
 * Adding support and example for `/record-similarity`
 * Adding line to `entities` example to show how to use Indoc Coref Server.
