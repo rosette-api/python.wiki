@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.31.0 (18 November 2024)
+* Rebranding Rosette -> Analytics
+* Use new url and api key header.
+* Drop 3.8 and add 3.13.
+
 ### 1.30.0 (10 July 2024)
 * Solved compatibility issue with requests >= 2.32.0
 * record_similarity allows calls with `RecordSimilarityParameters` without fields and properties 
