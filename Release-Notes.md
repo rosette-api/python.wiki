@@ -1,6 +1,10 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.39.0 (05 October 2026)
+* Added support for record similarity comparison method
+* Drop 3.9 and 3.10 compatibility, add support for 3.14
+
 ### 1.31.0 (18 November 2024)
 * Rebranding Rosette -> Analytics
 * Use new url and api key header.
